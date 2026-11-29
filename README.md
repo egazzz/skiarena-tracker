@@ -50,6 +50,7 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
 - **Pass years.** Each pass year has its own period and price. Statistics are calculated per year, with a year-to-year comparison.
 - **Travel, fuel & CO₂.** Set your home town, drive type (petrol, diesel, LPG, electric) and consumption once. For each mountain day you choose how you got there: car, car pool, public transport or without a car. The app estimates kilometres, fuel costs and CO₂ – and the CO₂ you saved. Road distances to all resorts are looked up once via OpenStreetMap and can be adjusted. The fuel price is set per pass year.
 - **Extra costs.** Track extras such as bike transport or a dog. They appear as a separate total and are not counted towards the payback.
+- **Days without lifts and other resorts.** Mark a day as “no lift” (e.g. a ski tour with the climb on foot), or log a day in any other resort outside your pass with its own costs. Both count as mountain days in the statistics but add nothing to your pass value. A ticket price of 0 also means the day is not counted.
 - **Resort at your location.** When logging a day, one tap picks the resort of your ski pass that is closest to where you are (up to 20 km).
 - **Dark mode.** Follows your phone's setting automatically, or set it to light or dark in the settings.
 - **Guided setup.** On first launch a short wizard walks you through language and appearance, your ski pass, the pass year and price, travel and backup. You can run it again from the settings.
