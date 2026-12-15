@@ -36,6 +36,11 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
     <td align="center"><img src="screenshots/slope-check.png" width="220" alt="Slope check (RCT)"><br><sub>Slope check (RCT)</sub></td>
     <td align="center"><img src="screenshots/large-text.png" width="220" alt="150 % size, legible font"><br><sub>150 % size, legible font</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="screenshots/resort-edit.png" width="220" alt="Edit a resort"><br><sub>Edit a resort</sub></td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 
 <sub>Screenshots of the iPhone/web version with demo data. The Android app looks the same.</sub>
@@ -46,7 +51,7 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
 
 - **Ski passes as profiles.** Each profile is one ski pass network with its own mountain days, pass years and prices: Südtirol Skiarena (18 resorts), Dolomiti Superski (12 areas), Zillertal Superskipass (5 areas) or a custom pass with your own resorts. Switch by tapping the profile name at the top. Document safe and travel settings are shared.
 - **Log mountain days.** Pick the resort, activity (skiing, ski touring, tobogganing, hiking, biking), lift use and date. "Today like last time" adds a day with one tap.
-- **Pass payback.** Each day is valued at what it would have cost without the pass. Prices come from a configurable price table, with optional per-resort prices and per-entry overrides. You see how much is left until the pass has paid off, or how much you have saved.
+- **Pass payback.** Each day is valued at what it would have cost without the pass. Every resort comes with its official prices built in (adult day ticket, high season 2026/27, and lift rides where known); a configurable price table covers the rest, and you can override prices per resort or per entry. You see how much is left until the pass has paid off, or how much you have saved.
 - **Pass years.** Each pass year has its own period and price. Statistics are calculated per year, with a year-to-year comparison.
 - **Travel, fuel & CO₂.** Set your home town, drive type (petrol, diesel, LPG, electric) and consumption once. For each mountain day you choose how you got there: car, car pool, public transport or without a car. The app estimates kilometres, fuel costs and CO₂ – and the CO₂ you saved. Road distances to all resorts are looked up once via OpenStreetMap and can be adjusted. The fuel price is set per pass year.
 - **Extra costs.** Track extras such as bike transport or a dog. They appear as a separate total and are not counted towards the payback.
@@ -55,7 +60,7 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
 - **Dark mode.** Follows your phone's setting automatically, or set it to light or dark in the settings.
 - **Guided setup.** On first launch a short wizard walks you through language and appearance, your ski pass, the pass year and price, travel and backup. You can run it again from the settings.
 - **Statistics with charts.** A payback curve shows how the ticket value adds up over the pass year and the day the pass paid off, plus days per month (winter/summer) and per weekday. Value by sport, winter/summer split and an explorer list of all resorts with your visits. Switch between a compact view with the key numbers and the detailed view.
-- **Resorts.** All resorts of the selected pass with key figures, links to the official webcam pages and your own visit history. Add your own resorts at any time.
+- **Resorts.** All resorts of the selected pass with key figures, the day-ticket price, links to the official website and webcam pages and your own visit history. Each resort has an **Edit** dialog for its prices and distance (and name and website for your own resorts). Add your own resorts at any time.
 - **Document safe and slope check.**
   - Store your ski liability insurance (RCT, mandatory in Italy under D.Lgs. 40/2021) as a PDF or photo. The legal notice is shown for passes with resorts in Italy.
   - Show it during a check in Italian, offline and full screen.
