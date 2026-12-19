@@ -85,6 +85,8 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
 
 **Requirements:** Android 5.0 (API 21) or newer.
 
+> **Google Play Protect shows “Harmful app blocked”?** The app is not distributed through the Play Store and the file is new to Google, so Play Protect may warn about it, although nothing in the app has changed. If you downloaded the APK from this repository's [Releases](../../releases/latest) page, choose **Install anyway**. Please do not install copies from other sources.
+
 ### iPhone (and any browser)
 
 1. Open **https://egazzz.github.io/skiarena-tracker/** in **Safari** (if you got the link in WhatsApp, long-press it → *Open in Safari*).
@@ -115,6 +117,7 @@ The iPhone version has the same features as the Android app, with a few differen
 |---|---|
 | Internet | Checking for and downloading updates |
 | Install apps | Installing downloaded updates (Android asks once) |
+| Location | Only when you tap “Pick the resort at my location”. Used on the device to find the closest resort, never stored or sent |
 
 The iPhone version needs no permissions.
 
