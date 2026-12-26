@@ -77,6 +77,14 @@ An app for ski pass holders – **Südtirol Skiarena**, **Dolomiti Superski**, *
 
 ## Installation
 
+### Ski touring on pistes (South Tyrol)
+
+Resort cards show the daytime and evening ski touring rules where available (source: [AVS](https://alpenverein.it/unterwegs/bergsport/pistentouren/), as of 22 December 2026). Always check with the resort first.
+
+### Avalanche situation
+
+The Resorts tab shows danger level and avalanche problems for a region you choose (Tyrol, South Tyrol, Trentino). Data: [lawinen.report](https://lawinen.report/), CC BY 4.0, downloaded from static.avalanche.report. It does not replace the full bulletin.
+
 ### Android
 
 1. Download the latest `.apk` from [Releases](../../releases/latest).
@@ -115,7 +123,7 @@ The iPhone version has the same features as the Android app, with a few differen
 
 | Permission | Why |
 |---|---|
-| Internet | Checking for and downloading updates |
+| Internet | Checking for and downloading updates, loading the avalanche bulletin |
 | Install apps | Installing downloaded updates (Android asks once) |
 | Location | Only when you tap “Pick the resort at my location”. Used on the device to find the closest resort, never stored or sent |
 
