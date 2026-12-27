@@ -91,7 +91,7 @@ Resort cards offer a 3-day forecast ([Weather data by Open-Meteo.com](https://op
 
 ### Snow and lifts
 
-For resorts in South Tyrol you can load snow depths and open lifts and slopes (data: [Open Data Hub South Tyrol](https://opendatahub.com/), LTS). Figures may be out of date.
+The snow report is fetched when you open the Resorts tab and kept for 30 minutes. For resorts in South Tyrol you can view snow depths and open lifts and slopes (data: [Open Data Hub South Tyrol](https://opendatahub.com/), LTS). Figures may be out of date.
 
 ### Android
 
