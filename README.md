@@ -85,6 +85,14 @@ Resort cards show the daytime and evening ski touring rules where available (sou
 
 The Resorts tab shows danger level and avalanche problems for a region you choose (Tyrol, South Tyrol, Trentino). Data: [lawinen.report](https://lawinen.report/), CC BY 4.0, downloaded from static.avalanche.report. It does not replace the full bulletin.
 
+### Weather and public transport
+
+Resort cards offer a 3-day forecast ([Weather data by Open-Meteo.com](https://open-meteo.com/), CC BY 4.0; the resort's coordinates are sent to Open-Meteo when you tap the button) and public transport directions in Google Maps.
+
+### Snow and lifts
+
+For resorts in South Tyrol you can load snow depths and open lifts and slopes (data: [Open Data Hub South Tyrol](https://opendatahub.com/), LTS). Figures may be out of date.
+
 ### Android
 
 1. Download the latest `.apk` from [Releases](../../releases/latest).
